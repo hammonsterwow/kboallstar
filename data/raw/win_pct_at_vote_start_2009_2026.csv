@@ -1,4 +1,12 @@
 year,team_id,vote_start_date,standings_date,rank,games,wins,losses,ties,official_win_pct,calculated_win_pct,source_url,source_status
+2010,SK,2010-06-01,2010-05-31,1,49,33,16,0,0.673,0.673469388,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
+2010,DOOSAN,2010-06-01,2010-05-31,2,50,28,21,1,0.560,0.571428571,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
+2010,SAMSUNG,2010-06-01,2010-05-31,2,50,28,22,0,0.560,0.560000000,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
+2010,KIA,2010-06-01,2010-05-31,4,50,25,25,0,0.500,0.500000000,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
+2010,LOTTE,2010-06-01,2010-05-31,5,51,23,28,0,0.451,0.450980392,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
+2010,LG,2010-06-01,2010-05-31,6,49,22,26,1,0.449,0.458333333,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
+2010,HANWHA,2010-06-01,2010-05-31,7,50,20,30,0,0.400,0.400000000,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
+2010,NEXEN,2010-06-01,2010-05-31,8,51,20,31,0,0.392,0.392156863,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
 2011,SK,2011-05-30,2011-05-29,1,43,28,15,0,0.651,0.651162791,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
 2011,LG,2011-05-30,2011-05-29,2,47,27,20,0,0.574,0.574468085,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
 2011,SAMSUNG,2011-05-30,2011-05-29,3,46,24,20,2,0.545,0.545454545,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
