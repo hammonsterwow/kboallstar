@@ -1,4 +1,12 @@
 year,team_id,vote_start_date,standings_date,rank,games,wins,losses,ties,official_win_pct,calculated_win_pct,source_url,source_status
+2009,DOOSAN,2009-05-26,2009-05-25,1,40,25,13,2,0.625,0.657894737,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
+2009,SK,2009-05-26,2009-05-25,2,44,27,13,4,0.614,0.675000000,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
+2009,KIA,2009-05-26,2009-05-25,3,44,22,19,3,0.500,0.536585366,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
+2009,LG,2009-05-26,2009-05-25,4,44,21,20,3,0.477,0.512195122,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
+2009,SAMSUNG,2009-05-26,2009-05-25,5,43,19,24,0,0.442,0.441860465,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
+2009,HANWHA,2009-05-26,2009-05-25,6,40,16,21,3,0.400,0.432432432,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
+2009,LOTTE,2009-05-26,2009-05-25,7,43,17,26,0,0.395,0.395348837,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
+2009,HEROES,2009-05-26,2009-05-25,8,42,15,26,1,0.357,0.365853659,https://assetguide.tistory.com/562,historical_secondary_sources_cross_checked
 2010,SK,2010-06-01,2010-05-31,1,49,33,16,0,0.673,0.673469388,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
 2010,DOOSAN,2010-06-01,2010-05-31,2,50,28,21,1,0.560,0.571428571,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
 2010,SAMSUNG,2010-06-01,2010-05-31,2,50,28,22,0,0.560,0.560000000,https://www.koreabaseball.com/Record/TeamRank/TeamRankDaily.aspx,user_supplied_kbo_screenshot
